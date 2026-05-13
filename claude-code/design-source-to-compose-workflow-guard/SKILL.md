@@ -1,6 +1,10 @@
 ---
 name: design-source-to-compose-workflow-guard
-description: Use this skill when a frozen UI design source such as HTML/CSS, UI spec, screenshot, Figma export, or design doc is about to be converted into Android Jetpack Compose implementation. It is a user-level, project-agnostic workflow guard: analyze sources, split tokens/components/app structure/page states, separate static UI from business logic, and generate the next prompt when requested.
+description: >-
+  Use this skill when a frozen UI design source is about to be converted into
+  an Android Jetpack Compose implementation plan. It guards the workflow by
+  separating design analysis, tokens, components, static UI, and later business
+  logic.
 ---
 
 # design-source-to-compose-workflow-guard
