@@ -54,30 +54,22 @@ design-source-to-compose-workflow-guard/
 macOS / Linux：
 
 ```bash
-mkdir -p "$HOME/.agents/skills/design-source-to-compose-workflow-guard"
-cp codex/design-source-to-compose-workflow-guard/SKILL.md "$HOME/.agents/skills/design-source-to-compose-workflow-guard/SKILL.md"
+mkdir -p "$HOME/.codex/skills/design-source-to-compose-workflow-guard"
+cp codex/design-source-to-compose-workflow-guard/SKILL.md "$HOME/.codex/skills/design-source-to-compose-workflow-guard/SKILL.md"
 ```
 
 Windows PowerShell：
 
 ```powershell
-New-Item -ItemType Directory -Force "$env:USERPROFILE\.agents\skills\design-source-to-compose-workflow-guard"
-Copy-Item "codex\design-source-to-compose-workflow-guard\SKILL.md" "$env:USERPROFILE\.agents\skills\design-source-to-compose-workflow-guard\SKILL.md" -Force
+New-Item -ItemType Directory -Force "$env:USERPROFILE\.codex\skills\design-source-to-compose-workflow-guard"
+Copy-Item "codex\design-source-to-compose-workflow-guard\SKILL.md" "$env:USERPROFILE\.codex\skills\design-source-to-compose-workflow-guard\SKILL.md" -Force
 ```
 
 Codex 项目级安装只在这个 skill 只服务当前仓库时使用：
 
 ```text
-<repo>/.agents/skills/design-source-to-compose-workflow-guard/SKILL.md
+<repo>/.codex/skills/design-source-to-compose-workflow-guard/SKILL.md
 ```
-
-不要把用户级通用 skill 默认放到：
-
-```text
-docs/skills/...
-```
-
-`docs/skills/...` 只能作为普通项目文档手动引用，不是默认推荐的用户级 skill 安装位置。
 
 ### 2.2 Claude Code：用户级安装，默认推荐
 
