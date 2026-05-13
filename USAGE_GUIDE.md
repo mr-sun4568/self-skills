@@ -48,15 +48,15 @@ skill 告诉 AI：不能跳流程、不能混 UI 和业务、怎么拆下一步 
 macOS / Linux：
 
 ```bash
-mkdir -p "$HOME/.agents/skills/design-source-to-compose-workflow-guard"
-cp codex/design-source-to-compose-workflow-guard/SKILL.md "$HOME/.agents/skills/design-source-to-compose-workflow-guard/SKILL.md"
+mkdir -p "$HOME/.codex/skills/design-source-to-compose-workflow-guard"
+cp codex/design-source-to-compose-workflow-guard/SKILL.md "$HOME/.codex/skills/design-source-to-compose-workflow-guard/SKILL.md"
 ```
 
 Windows PowerShell：
 
 ```powershell
-New-Item -ItemType Directory -Force "$env:USERPROFILE\.agents\skills\design-source-to-compose-workflow-guard"
-Copy-Item "codex\design-source-to-compose-workflow-guard\SKILL.md" "$env:USERPROFILE\.agents\skills\design-source-to-compose-workflow-guard\SKILL.md" -Force
+New-Item -ItemType Directory -Force "$env:USERPROFILE\.codex\skills\design-source-to-compose-workflow-guard"
+Copy-Item "codex\design-source-to-compose-workflow-guard\SKILL.md" "$env:USERPROFILE\.codex\skills\design-source-to-compose-workflow-guard\SKILL.md" -Force
 ```
 
 使用方式：
@@ -72,16 +72,8 @@ Copy-Item "codex\design-source-to-compose-workflow-guard\SKILL.md" "$env:USERPRO
 只有当这个 skill 是当前仓库专用时，才放到项目里：
 
 ```text
-<repo>/.agents/skills/design-source-to-compose-workflow-guard/SKILL.md
+<repo>/.codex/skills/design-source-to-compose-workflow-guard/SKILL.md
 ```
-
-不要把用户级通用 skill 默认放到：
-
-```text
-docs/skills/design-source-to-compose-workflow-guard/SKILL.md
-```
-
-`docs/skills` 可以放普通说明文档，但不应该作为用户级 skill 的默认安装位置。
 
 ### 2.2 Claude Code
 
